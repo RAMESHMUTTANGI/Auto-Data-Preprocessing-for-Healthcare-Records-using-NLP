@@ -1,0 +1,101 @@
+PatientID,Gender,Age,Diagnosis,Treatment,Age_Category,Medicine,Blood_Pressure,Sugar_Level,Risk_Level,Treatment_Timeline
+1,10,20.0,20,Rest,31,42,153,103,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+2,12,12.0,21,Oxygen,30,40,120,158,Medium,"Day 1-5: Med C, Day 6-10: Med D"
+3,10,NaN,22,Chemotherapy,33,41,141,154,High,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+4,11,65.0,20,Rest,32,40,141,117,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+5,10,NaN,-1,Medicine,33,41,104,121,Low,Consult doctor
+6,11,33.0,-1,Medicine,31,42,148,118,High,Consult doctor
+7,10,3.0,-1,Oxygen,30,40,101,126,Low,Consult doctor
+8,12,34.0,22,Chemotherapy,31,42,119,93,Low,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+9,11,75.0,20,Rest,32,40,102,79,Low,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+10,11,10.0,-1,Medicine,30,40,94,166,High,Consult doctor
+11,10,20.0,20,Rest,31,42,104,79,Low,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+12,12,12.0,-1,Oxygen,30,40,84,170,High,Consult doctor
+13,10,NaN,20,Rest,33,41,105,190,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+14,12,65.0,-1,Oxygen,32,40,156,102,High,Consult doctor
+15,10,NaN,22,Chemotherapy,33,41,131,123,Medium,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+16,11,33.0,20,Rest,31,42,105,137,Medium,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+17,10,3.0,-1,Medicine,30,40,176,142,High,Consult doctor
+18,11,34.0,-1,Medicine,31,42,143,132,High,Consult doctor
+19,10,75.0,-1,Oxygen,32,40,101,123,Low,Consult doctor
+20,12,10.0,22,Chemotherapy,30,40,152,120,High,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+21,11,20.0,20,Rest,31,42,84,86,Low,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+22,11,12.0,-1,Medicine,30,40,157,196,High,Consult doctor
+23,10,NaN,20,Rest,33,41,84,156,Medium,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+24,12,65.0,-1,Oxygen,32,40,105,102,Low,Consult doctor
+25,10,NaN,20,Rest,33,41,164,104,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+26,12,33.0,-1,Oxygen,31,42,102,150,Medium,Consult doctor
+27,10,3.0,22,Chemotherapy,30,40,151,139,High,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+28,11,34.0,20,Rest,31,42,156,165,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+29,10,75.0,-1,Medicine,32,40,149,95,High,Consult doctor
+30,11,10.0,-1,Medicine,30,40,119,169,High,Consult doctor
+31,10,20.0,-1,Oxygen,31,42,105,74,Low,Consult doctor
+32,12,12.0,22,Chemotherapy,30,40,161,145,High,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+33,11,NaN,20,Rest,33,41,146,189,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+34,11,65.0,-1,Medicine,32,40,168,163,High,Consult doctor
+35,10,NaN,20,Rest,33,41,98,95,Low,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+36,12,33.0,-1,Oxygen,31,42,163,107,High,Consult doctor
+37,10,3.0,20,Rest,30,40,84,189,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+38,12,34.0,-1,Oxygen,31,42,150,131,High,Consult doctor
+39,10,75.0,22,Chemotherapy,32,40,105,135,Medium,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+40,11,10.0,20,Rest,30,40,161,135,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+41,10,20.0,-1,Medicine,31,42,107,97,Low,Consult doctor
+42,11,12.0,-1,Medicine,30,40,103,172,High,Consult doctor
+43,10,NaN,-1,Oxygen,33,41,136,152,Medium,Consult doctor
+44,12,65.0,22,Chemotherapy,32,40,90,106,Low,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+45,11,NaN,20,Rest,33,41,135,132,Medium,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+46,11,33.0,-1,Medicine,31,42,133,153,Medium,Consult doctor
+47,10,3.0,20,Rest,30,40,109,80,Low,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+48,12,34.0,-1,Oxygen,31,42,90,121,Low,Consult doctor
+49,10,75.0,20,Rest,32,40,178,153,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+50,12,10.0,-1,Oxygen,30,40,83,156,Medium,Consult doctor
+51,10,20.0,22,Chemotherapy,31,42,174,189,High,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+52,11,12.0,20,Rest,30,40,149,198,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+53,10,NaN,-1,Medicine,33,41,96,148,Medium,Consult doctor
+54,11,65.0,-1,Medicine,32,40,153,105,High,Consult doctor
+55,10,NaN,-1,Oxygen,33,41,121,112,Medium,Consult doctor
+56,12,33.0,22,Chemotherapy,31,42,94,107,Low,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+57,11,3.0,20,Rest,30,40,167,115,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+58,11,34.0,-1,Medicine,31,42,139,184,High,Consult doctor
+59,10,75.0,20,Rest,32,40,102,80,Low,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+60,12,10.0,-1,Oxygen,30,40,164,159,High,Consult doctor
+61,10,20.0,20,Rest,31,42,154,186,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+62,12,12.0,-1,Oxygen,30,40,165,124,High,Consult doctor
+63,10,NaN,22,Chemotherapy,33,41,156,89,High,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+64,11,65.0,20,Rest,32,40,173,179,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+65,10,NaN,-1,Medicine,33,41,121,161,High,Consult doctor
+66,11,33.0,-1,Medicine,31,42,118,107,Low,Consult doctor
+67,10,3.0,-1,Oxygen,30,40,140,101,Medium,Consult doctor
+68,12,34.0,22,Chemotherapy,31,42,105,79,Low,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+69,11,75.0,20,Rest,32,40,128,119,Medium,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+70,11,10.0,-1,Medicine,30,40,147,77,High,Consult doctor
+71,10,20.0,20,Rest,31,42,165,100,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+72,12,12.0,-1,Oxygen,30,40,146,116,High,Consult doctor
+73,10,NaN,20,Rest,33,41,103,187,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+74,12,65.0,-1,Oxygen,32,40,158,191,High,Consult doctor
+75,10,NaN,22,Chemotherapy,33,41,89,71,Low,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+76,11,33.0,20,Rest,31,42,158,108,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+77,10,3.0,-1,Medicine,30,40,136,180,High,Consult doctor
+78,11,34.0,-1,Medicine,31,42,84,107,Low,Consult doctor
+79,10,75.0,-1,Oxygen,32,40,166,198,High,Consult doctor
+80,12,10.0,22,Chemotherapy,30,40,152,81,High,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+81,11,20.0,20,Rest,31,42,101,196,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+82,11,12.0,-1,Medicine,30,40,103,169,High,Consult doctor
+83,10,NaN,20,Rest,33,41,143,91,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+84,12,65.0,-1,Oxygen,32,40,95,146,Medium,Consult doctor
+85,10,NaN,22,Chemotherapy,33,41,99,104,Low,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+86,11,33.0,20,Rest,31,42,94,179,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+87,10,3.0,-1,Medicine,30,40,133,164,High,Consult doctor
+88,11,34.0,-1,Medicine,31,42,113,98,Low,Consult doctor
+89,10,75.0,-1,Oxygen,32,40,136,163,High,Consult doctor
+90,12,10.0,22,Chemotherapy,30,40,151,86,High,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+91,11,20.0,20,Rest,31,42,80,113,Low,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+92,11,12.0,-1,Medicine,30,40,145,191,High,Consult doctor
+93,10,NaN,20,Rest,33,41,138,181,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+94,10,65.0,20,Rest,32,40,147,104,High,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+95,12,NaN,-1,Oxygen,33,41,174,163,High,Consult doctor
+96,10,33.0,22,Chemotherapy,31,42,172,132,High,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
+97,11,3.0,20,Rest,30,40,102,103,Low,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+98,10,34.0,20,Rest,31,42,118,88,Low,"Day 1-3: Med A, Day 4-7: Med B, Day 8: Review"
+99,12,75.0,-1,Oxygen,32,40,99,158,Medium,Consult doctor
+100,10,10.0,22,Chemotherapy,30,40,92,152,Medium,"Day 1-7: Med E, Day 8-14: Med F, Day 15: chemotherapy"
